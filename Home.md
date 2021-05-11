@@ -14,11 +14,11 @@ bash draw_area.sh
 
 2. A selection by id of the input will appear (select the stylus/pen)
 
+<img src="tutorial-usage.gif" width=340>
+
 And done! the tablet is now configured to work on the selected screen area
 
 
 # IMPORTANT
 The script does not auto execute at the start or saves any configuration
 you **have** to run the script at every log-in you do!
-
-
